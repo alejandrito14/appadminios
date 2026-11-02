@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "398081807092",
+    "project_id": "is-u-order-admin",
+    "storage_bucket": "is-u-order-admin.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:398081807092:android:bb291dba84d75f211b44a1",
+        "android_client_info": {
+          "package_name": "com.isuorderadmin.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "398081807092-523r3v16dssugspihc8m8p2qdef9i64m.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAPxn1ivTvDv5Pj7ZLf9F0ppugmOmoy16Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "398081807092-523r3v16dssugspihc8m8p2qdef9i64m.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

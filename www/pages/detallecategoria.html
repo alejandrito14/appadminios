@@ -1,0 +1,182 @@
+<div class="page" data-name="detallecategoria">
+  <div class="navbar colornavbar">
+    <div class="navbar-inner">
+      <div class="left" >
+        <a href="#" style="color: #fefefe!important" class="link icon-only panel-open" data-panel="left">
+          <i class="icon f7-icons ios-only">menu</i>
+          <i class="icon material-icons md-only">menu</i>
+        </a>
+      </div>
+
+      <div class="title sliding  w-100">
+
+
+      </div>
+
+      <div class="right" >
+
+           <!-- <a  style="color: #fefefe!important" class=""  href="/carrito/" >
+                <i class="icon material-icons ios-only">shopping_cart</i>
+                <i class="icon material-icons md-only">shopping_cart</i>
+                               <span class="badge1">0</span>
+
+                <span class="if-not-md"></span>
+
+            </a> -->
+            
+     <!--   <a  style="color: #fefefe!important" href="/home/" class="" >
+        <i class="icon f7-icons ios-only">arrow_left</i>
+        <i class="icon material-icons md-only">arrow_left</i>
+        <span class="if-not-md"></span>
+
+      </a> -->
+
+    </div>
+    <div class="title sliding">
+      <figure class="logo-title"></figure></div>
+
+
+    </div>
+  </div>
+  <div class="page-content ptr-content ptr-content-totales">
+
+
+    <div class="row">
+      <div class="col">
+        <div class="block">
+        <div style="text-align: center;" id="nombresucursal1" class="sucursaldiv"></div>
+
+
+        
+          <div
+        data-pagination='{"el": ".swiper-pagination"}'
+        data-space-between="10"
+        data-slides-per-view="2"
+    
+        class="swiper-container swiper-init demo-swiper"
+      >
+        <div class="swiper-wrapper" id="slidecategoria">
+         <!--  <div class="swiper-slide">Slide 1</div>
+          <div class="swiper-slide">Slide 2</div>
+          <div class="swiper-slide">Slide 3</div>
+          <div class="swiper-slide">Slide 4</div>
+          <div class="swiper-slide">Slide 5</div>
+          <div class="swiper-slide">Slide 6</div>
+          <div class="swiper-slide">Slide 7</div>
+          <div class="swiper-slide">Slide 8</div>
+          <div class="swiper-slide">Slide 9</div>
+          <div class="swiper-slide">Slide 10</div> -->
+        </div>
+      </div>
+
+      
+
+       <form class="searchbar bordesredondeados" style="background: #ffffff!important;">
+            <div class="searchbar-inner">
+              <div class="searchbar-input-wrap">
+                <input type="search" placeholder="Buscar producto" id="buscador2" onkeyup="FiltrarPorNombrePaquete()" style="font-size: 16px;" />
+                <i class="searchbar-icon"></i>
+                <span class="input-clear-button"></span>
+              </div>
+              <span class="searchbar-disable-button if-not-aurora">Cancel</span>
+            </div>
+          </form>
+      
+        <div class="list media-list ">
+          <ul id="listadopaquetes">
+
+          
+        </ul>
+      </div>
+
+
+
+     
+      <div class="block block-strong row">
+           <!--  <div class="col"><a class="button convert-form-to-data link back"  style="background: #15496e;color: #fefefe;">CANCELAR</a></div>
+            <div class="col"><a class="button fill-form-from-data" onclick="Registrar()" style="background: #15496e;color: #fefefe;">REGISTRAR</a></div> -->
+          </div>
+
+          
+
+        </div>
+      </div>
+    </div>
+
+    
+
+     
+
+
+
+
+
+
+
+  </div>
+
+    <div class="fab fab-right-bottom iconopedido" style=" padding-bottom: 5em;" >
+    <a  class="link pedidospendientes" style="background: #ed6a41" href="/estatuspedidos/">
+      P
+     <span class="badge2">0</span>
+    </a>
+   
+  </div>
+
+     <div class="fab fab-right-bottom iconocarrito"  style="   ">
+    <a  class="link" style="background: #ed6a41" href="/carrito/">
+      <i class="icon material-icons if-not-md">shopping_cart</i>
+      <i class="icon material-icons md-only">shopping_cart</i>
+     <span class="badge1">0</span>
+
+    </a>
+  </div>
+
+         <div class="fab fab-right-top ">
+        <a href="/home/" class="regresar">
+          <i class="icon f7-icons if-not-md">arrow_left</i>
+          <i class="icon material-icons md-only">arrow_left</i>
+        </a>
+       
+      </div>
+</div>
+
+<style>
+  .demo-swiper .swiper-slide {
+    font-size: 25px;
+    font-weight: 300;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #fff;
+    color: #000;
+  }
+
+  .demo-swiper .swiper-slide {
+    box-sizing: border-box;
+    border: 1px solid #ddd;
+    background: #fff;
+  }
+
+  .demo-swiper {
+    margin: 0px 0 35px;
+    font-size: 18px;
+    height: 120px;
+  }
+
+  .demo-swiper.demo-swiper-auto .swiper-slide {
+    width: 85%;
+  }
+
+  .demo-swiper.demo-swiper-auto .swiper-slide:nth-child(2n) {
+    width: 70%;
+  }
+
+  .demo-swiper.demo-swiper-auto .swiper-slide:nth-child(3n) {
+    width: 30%;
+  }
+
+  .swiper-slide{
+    width: 136px!important;
+  }
+</style>

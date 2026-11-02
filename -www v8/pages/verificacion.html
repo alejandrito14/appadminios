@@ -1,0 +1,57 @@
+ <div class="page verification-page"  data-name="verificacion">
+     <div class="navbar  colornavbar">
+         <div class="navbar-inner sliding">
+            <div class="title sliding  w-100">
+                <h1 class="block-title">Verificación de token</h1>
+
+
+            </div>
+
+            <div class="right" >
+
+               <!--  <a  style="color: #fefefe!important" class="link back" >
+                    <i class="icon f7-icons ios-only">arrow_left</i>
+                    <i class="icon material-icons md-only">arrow_left</i>
+                    <span class="if-not-md"></span>
+
+                </a> -->
+
+            </div>
+
+             
+         </div>
+     </div>
+     <div class=""><img src="img/background.png" alt=""></div>
+     <div class="page-content  text-align-center">
+<!--          <h1>Verificación de código</h1>
+ -->         <p class="" style="color: black;">
+             Ingrese el token de 6 dígitos que se envió al e-mail y al celular de la cuenta proporcionada
+         </p>
+         <div class="list  no-hairlines-md">
+            <input type="text" name="v_email" placeholder="EMAIL" id="v_email" style="display: none;">
+            <ul>
+                <li class="item-content item-input">
+                    <div class="item-inner">
+                        <div class="item-input-wrap">
+                            <input type="password" placeholder="" class="text-align-center " id="token" placeholder="000000">
+                            <span class="input-clear-button"></span>
+                        </div>
+                    </div>
+                </li>
+             </ul>
+         </div>
+         
+         <a onclick="VerificarToken()"  class="button button-fill fill-form-from-data botonesredondeado botones">Verificar</a>
+         <br>
+         <br>
+         <a onclick="ReenvioToken()"  class="button button-fill fill-form-from-data botonesredondeado botones">Reenviar token</a>
+     </div>
+
+      <div class="fab fab-right-top color-orange">
+        <a class="link back regresar">
+          <i class="icon f7-icons if-not-md">arrow_left</i>
+          <i class="icon material-icons md-only">arrow_left</i>
+        </a>
+       
+      </div>
+</div>

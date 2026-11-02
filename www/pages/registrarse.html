@@ -1,0 +1,487 @@
+<div class="page" data-name="registrarse">
+	<div class="navbar colornavbar" style="">
+		<div class="navbar-inner">
+
+			<div class="title sliding  w-100">
+				<h1 class="block-title">Registro de usuario</h1>
+
+
+			</div>
+
+			<div class="right" >
+
+			<!-- 	<a  style="color: #fefefe!important" href="/" >
+					<i class="icon f7-icons ios-only">arrow_left</i>
+					<i class="icon material-icons md-only">arrow_left</i>
+					<span class="if-not-md"></span>
+
+				</a> -->
+
+			</div>
+
+
+
+
+			<div class="title sliding">
+				<figure class="logo-title"></figure></div>
+
+				<form data-search-container=".components-list" data-search-in="a" class="searchbar searchbar-expandable searchbar-components searchbar-init botonesredondeado">
+					<div class="searchbar-inner">
+						<div class="searchbar-input-wrap">
+							<input type="search" placeholder="Search components" />
+							<i class="searchbar-icon"></i>
+							<span class="input-clear-button"></span>
+						</div>
+						<span class="searchbar-disable-button">Cancel</span>
+					</div>
+				</form>
+			</div>
+		</div>
+		<div class="page-content ptr-content ptr-content-totales">
+			<!-- <div class="ptr-preloader">
+				<div class="preloader"></div>
+				<div class="ptr-arrow"></div>
+			</div>  -->
+			<div class="row">
+				<div class="col">
+
+
+					<div class="divisiones" ><span style="margin-top: .5em;margin-left: .5em;">Datos generales</span></div>
+					<div class="block">
+						<form class="list" id="my-form">
+
+							<ul>
+								<li>
+
+
+									<div class="item-content item-input">
+										<div class="item-inner">
+											<div class="item-title item-label" style="">*Nombre</div>
+											<div class="item-input-wrap">
+												<input type="text" name="name" placeholder="Nombre" class="mayusculas place input-with-value" id="v_nombre" >
+												<span class="input-clear-button"></span>
+											
+											</div>
+												<label for="" id="lblnombre" class="lbl" style="color:red;"></label>
+										</div>
+									</div>
+								</li>
+								<li>
+									<div class="item-content item-input">
+										<div class="item-inner">
+											<div class="item-title item-label">*Apellido paterno</div>
+											<div class="item-input-wrap">
+												<input type="text" name="name" placeholder="Apellido paterno" id="v_paterno" class="mayusculas place input-with-value">
+												<span class="input-clear-button"></span>
+											</div>
+											<label for="" id="lblapellidop" class="lbl" style="color:red;"></label>
+										</div>
+									</div>
+								</li>
+								<li>
+									<div class="item-content item-input">
+										<div class="item-inner">
+											<div class="item-title item-label">*Apellido materno</div>
+											<div class="item-input-wrap">
+												<input type="text" name="name" placeholder="Apellido materno" id="v_materno" class="place input-with-value">
+												<span class="input-clear-button"></span>
+											</div>
+											<label class="lbl"  for="" id="lblapellidom" style="color:red;"></label>
+										</div>
+									</div>
+								</li>
+
+
+
+								<li>
+									<div class="item-content item-input">
+										<div class="item-inner">
+											<div class="item-title item-label">*Género</div>
+											<div class="item-input-wrap">
+												<select name="gender" id="v_sexo" class="">
+													<option value="0" class="special">Seleccionar género</option>
+													<option class="black" value="H" >HOMBRE</option>
+													<option class="black" value="M">MUJER</option>
+												</select>
+											</div>
+											<label for="" id="lblsexo" style="color:red;"></label>
+										</div>
+									</div>
+								</li>
+
+
+								<!-- <li>
+
+
+									<div class="item-content item-input">
+										<div class="item-inner">
+											<div class="item-title item-label">*FECHA DE NACIMIENTO</div>
+											<div class="item-input-wrap">
+												<input type="date" name="v_fecha" placeholder="TELÉFONO" id="v_fecha">
+												<label class="lbl"  style="color:red;" for="" id="lblfecha"></label>
+											</div>
+										</div>
+									</div>
+								</li> -->
+								<li>
+									<div class="item-content item-input">
+										<div class="item-inner">
+											<div class="item-title item-label">*Celular</div>
+											<div class="item-input-wrap">
+												<input type="text" name="v_celular" placeholder="Celular" id="v_celular" class="place input-with-value" >
+												<span class="input-clear-button"></span>
+											</div>
+											<label class="lbl"  for="" id="lblcelular"style="color:red;"></label>
+										</div>
+									</div>
+								</li>
+
+								<li>
+
+
+									<div class="item-content item-input">
+										<div class="item-inner">
+											<div class="item-title item-label">Teléfono</div>
+											<div class="item-input-wrap">
+												<input type="text" name="v_telefono" placeholder="Teléfono" id="v_telefono" class="place input-with-value">
+												<span class="input-clear-button"></span>
+											</div>
+											<label class="lbl"  for="" id="lbltelefono" style="color:red;"></label>
+										</div>
+									</div>
+								</li>
+
+								
+
+								
+
+								<li>
+									<div class="item-content item-input">
+										<div class="item-inner">
+											<div class="item-title item-label">*Edad</div>
+											<div class="item-input-wrap">
+												<input type="number" name="v_edad" placeholder="Edad" id="v_edad" onkeyup="ValidarEdad()" class="place input-with-value" >
+												<span class="input-clear-button"></span>
+												
+											</div>
+											<label class="lbledad"  for="" id="lbledad" style="color:red;"></label>
+										</div>
+									</div>
+								</li>
+
+								</ul>
+
+							</form>
+						</div>
+
+						<div class="divsiones3" ><span style="margin-top: .5em;margin-left: .5em;">Dirección</span></div>
+
+						<div class="block">
+
+							<form class="list">
+
+								<ul>
+
+									<li>
+									<div class="item-content item-input">
+										<div class="item-inner">
+											<div class="item-title " style="float: left;">¿Donde te encuentras?
+												
+											 </div>
+
+											 <a class="" type="button"  onclick="IniciarSeguimientoGeo2()">
+												  
+												    <span class="material-icons" style="color: red;font-size: 2.3em;">
+													person_pin_circle
+													</span>
+
+												</a>
+											
+											
+											
+										</div>
+									</div>
+								</li>
+
+
+
+
+								<li>
+									<div class="item-content item-input">
+										<div class="item-inner">
+											<div class="item-title item-label">*Código postal</div>
+											<div class="item-input-wrap">
+												<input type="text" id="v_codigopostal" name="" placeholder="Código postal"  onkeyup="Buscarcodigo();" class="codigopostalclase place input-with-value ">
+												<span class="input-clear-button"></span>
+												
+											</div>
+											<label class="lblcodigopostal"  for="" id="lblcodigopostal" style="color:red;"></label>
+										</div>
+									</div>
+								</li>
+
+
+								<li>
+									<div class="item-content item-input">
+										<div class="item-inner">
+											<div class="item-title item-label">*País</div>
+											<div class="item-input-wrap">
+												<select name="v_pais" placeholder="PAIS" id="v_pais" onchange="ObtenerEstado(0,$(this).val())" class=""></select>
+												
+											</div>
+											<label class="lblpais"  for="" id="lblpais" style="color:red;"></label>
+										</div>
+									</div>
+								</li>
+								<li>
+									<div class="item-content item-input">
+										<div class="item-inner">
+											<div class="item-title item-label">*Estado</div>
+											<div class="item-input-wrap">
+												<select name="v_estado" placeholder="ESTADO" id="v_estado" onchange="ObtenerMunicipios(0,$(this).val())" class=""><option value="0">Seleccionar estado</option></select>
+												
+											</div>
+											<label class="lblestado"  for="" id="lblestado" style="color:red;"></label>
+										</div>
+									</div>
+								</li>
+
+								<li>
+									<div class="item-content item-input">
+										<div class="item-inner">
+											<div class="item-title item-label">*Municipio</div>
+											<div class="item-input-wrap">
+												<select name="v_municipio" placeholder="MUNICIPIO" id="v_municipio" class="">
+													<option value="0">Seleccionar municipio</option>
+												</select>
+												
+											</div>
+											<label class="lblmunicipio"  for="" id="lblmunicipio" style="color:red;"></label>
+										</div>
+									</div>
+								</li>
+
+								<li>
+									<div class="item-content item-input">
+										<div class="item-inner">
+											<div class="item-title item-label">*Dirección</div>
+											<div class="item-input-wrap">
+												<input type="text" name="v_direccion" placeholder="Dirección" id="v_direccion" class="place input-with-value">
+												<span class="input-clear-button"></span>
+											</div>
+											<label class="lbldireccion"  for="" id="lbldireccion" style="color:red;"></label>
+										</div>
+									</div>
+								</li>
+
+									<li>
+									<div class="item-content item-input">
+										<div class="item-inner">
+											<div class="item-title item-label">*Colonia</div>
+											<div class="item-input-wrap">
+												<input type="text" name="v_colonia" placeholder="Colonia" id="v_colonia" class="place input-with-value" >
+												<span class="input-clear-button"></span>
+
+												
+											</div>
+											<label class="lblcolonia"  for="" id="lblcolonia" style="color:red;"></label>
+										</div>
+									</div>
+								</li>
+
+								<li>
+									<div class="item-content item-input">
+										<div class="item-inner">
+											<div class="item-title item-label">Referencia</div>
+											<div class="item-input-wrap">
+												<input type="text" name="v_referencia" placeholder="Referencia" class="place input-with-value" id="v_referencia" >
+													<span class="input-clear-button"></span>
+											</div>
+											<label class="lblreferencia"  for="" id="lblreferencia" style="color:red;"></label>
+										</div>
+									</div>
+								</li>
+
+
+
+								 <li>
+									<div class="item-content item-input">
+										<div class="item-inner">
+											<div class="item-title item-label" style="padding-bottom: 1em;">
+												<label style="">INE</label>
+												<div class="row" style="    margin-top: 1em;">
+											
+												<div class=" " style="    width: 12em;" href="/" onclick="AbrirModalFotoIne()" style="
+											   ">
+											 <span class="material-icons classinee">contact_mail</span>
+
+									 		</div>
+
+									 		<div class="check-list" style="display: none;"><span></span></div>
+													
+
+												</div>
+
+																			
+
+
+											</div>
+											
+												
+												
+										
+											<label  class="lbl" for="" id="lblnivel"style="color:red;"></label>
+										</div>
+									</div>
+								</li> 
+
+
+
+							</ul>
+
+						<div class="block row">
+			              <div style="background-color:#dfdfdf;border-radius:10px;padding-top: .5px;padding-bottom: .5px;display: none;" id="aparecerimagenine">
+			              <div class="block">
+			                  <div class="row no-gap" style="text-align: center;"> 
+			                   <img src="" id="imagenine" width="60">
+			                  </div>
+			                </div>
+					        </div>
+					      </div>
+						</form>
+					</div>
+					<div class="divisiones" ><span style="margin-top: .5em;margin-left: .5em;">Datos de acceso</span></div>
+					<div class="block">
+					<form class="list">
+							<ul>
+
+								<li>
+									<div class="item-content item-input">
+										<div class="item-inner">
+											<div class="item-title item-label">*E-mail</div>
+											<div class="item-input-wrap">
+												<input type="email" name="v_email" placeholder="Email" class="place input-with-value" id="v_email">
+												<span class="input-clear-button"></span>
+											</div>
+											<label class="lbl" style="color:red;" for="" id="lblemail"></label>
+										</div>
+									</div>
+								</li>
+
+								
+
+								<li>
+									<div class="item-content item-input">
+										<div class="item-inner">
+											<div class="item-title item-label">*Contraseña</div>
+											<div class="item-input-wrap">
+												<input type="password" name="v_contra1"  placeholder="Contraseña" id="v_contra1" class="place input-with-value" onkeyup="CoincidirContra2('v_contra1','v_contra2')">
+													<span class="input-clear-button"></span>
+											</div>
+											<label class="lbl" style="color:red;" for="" id="lblcontra1"></label>
+										</div>
+									</div>
+								</li>
+								<li>
+									<div class="item-content item-input">
+										<div class="item-inner">
+											<div class="item-title item-label">*Confirmar contraseña</div>
+											<div class="item-input-wrap">
+												<input type="password" name="v_contra2" placeholder="Confirmar contraseña" id="v_contra2" onkeyup ="CoincidirContra('v_contra1','v_contra2')" class="place input-with-value">
+													<span class="input-clear-button"></span>
+											</div>
+											<label class="lbl"  for="" id="lblcontra2" style="color:red;"></label>
+										</div>
+									</div>
+								</li>
+								<div id="respuesta" style="margin-left: 1em;"></div>
+								<li>
+									<div class="item-content item-input">
+										
+
+									</div>
+								</li>
+
+
+							</ul>
+						</form>
+						<div class="block block-strong row">
+						<!-- 	<div class="col"><a class="button convert-form-to-data botonesredondeado  botones" href="/" >CANCELAR</a></div> -->
+							<div class="col"></div>
+						</div>
+
+					</div>
+				</div>
+			</div>
+
+
+
+
+
+
+		</div>
+
+
+<!-- 
+		  <div class="fab fab-extended fab-center-bottom color-red">
+     <button type="button" class="button button-fill fill-form-from-data botonesredondeado botones" onclick="Registrar()"  style="    width: 14em;
+    margin-top: 1em;
+    margin-right: auto;
+    margin-left: auto;font-weight: bold;" id="btnregistro" >Registrar</button>
+  </div>
+ -->
+<!--  <button type="button" class="button button-fill fill-form-from-data botonesredondeado botones" onclick="Registrar()"  style="    width: 14em;
+    margin-top: 1em;
+    margin-right: auto;
+    margin-left: auto;font-weight: bold;" id="btnregistro" ></button>
+ -->
+   <div class="fab fab-right-bottom">
+   	 <a   onclick="Registrar()" class="guardarboton" id="btnregistro">
+     <span class="material-icons">
+			save
+			</span>
+		</a>
+    </div>
+  
+
+		  <div class="fab fab-right-top color-orange">
+        <a href="/" class="regresar">
+          <i class="icon f7-icons if-not-md">arrow_left</i>
+          <i class="icon material-icons md-only">arrow_left</i>
+        </a>
+       
+      </div>
+	</div>
+
+	<style>
+
+
+
+		.enviar{background:#d25959;box-shadow:none;color:white;margin-bottom:0;width:100px}
+		.enviar:hover{text-decoration:underline}
+		.confirmacion{font-size: 1.4rem;
+			line-height: 1.42857;
+			font-weight: 600;
+			color: rgba(0,0,0,0.9);
+			margin: 4px 0 12px 0;
+			text-align: left;
+			color: green;}
+			.negacion{font-size: 1.4rem;
+				line-height: 1.42857;
+				font-weight: 600;
+				color: rgba(0,0,0,0.9);
+				margin: 4px 0 12px 0;
+				text-align: left;
+				color: #d11124;}
+
+				.lbl{
+					color: red!important;
+				}
+
+
+
+					
+			</style>
+
+
+

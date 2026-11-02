@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>API_KEY</key>
+	<string>AIzaSyCw9k7bgcMOfom7jhzoR9Bg7ol3jIVnGMQ</string>
+	<key>GCM_SENDER_ID</key>
+	<string>398081807092</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.uorder.app</string>
+	<key>PROJECT_ID</key>
+	<string>is-u-order-admin</string>
+	<key>STORAGE_BUCKET</key>
+	<string>is-u-order-admin.firebasestorage.app</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:398081807092:ios:92b71187eb8cc3e81b44a1</string>
+</dict>
+</plist>

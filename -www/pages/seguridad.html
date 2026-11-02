@@ -1,0 +1,175 @@
+<div class="page" data-name="seguridad">
+	<div class="navbar colornavbar" style="">
+		<div class="navbar-inner">
+
+			<div class="title sliding  w-100">
+				<h1 class="block-title">Actualizar datos</h1>
+
+
+			</div>
+
+			<div class="right" >
+
+			<!-- 	<a  style="color: #fefefe!important" class="link back" >
+					<i class="icon f7-icons ios-only">arrow_left</i>
+					<i class="icon material-icons md-only">arrow_left</i>
+					<span class="if-not-md"></span>
+
+				</a> -->
+
+			</div>
+
+
+
+
+			<div class="title sliding">
+				<figure class="logo-title"></figure></div>
+
+				<form data-search-container=".components-list" data-search-in="a" class="searchbar searchbar-expandable searchbar-components searchbar-init">
+					<div class="searchbar-inner">
+						<div class="searchbar-input-wrap">
+							<input type="search" placeholder="Search components" />
+							<i class="searchbar-icon"></i>
+							<span class="input-clear-button"></span>
+						</div>
+						<span class="searchbar-disable-button">Cancel</span>
+					</div>
+				</form>
+			</div>
+		</div>
+		<div class="page-content ptr-content ptr-content-totales">
+			
+			<div class="row">
+				<div class="col">
+
+
+
+					<div class="divisiones" ><span style="margin-top: .5em;margin-left: .5em;">Datos de acceso</span></div>
+					<div class="block">
+					<form class="list">
+							<ul>
+
+								<li>
+									<div class="item-content item-input">
+										<div class="item-inner">
+											<div class="item-title item-label">*E-mail</div>
+											<div class="item-input-wrap">
+												<input type="email" name="v_email" placeholder="Email" class="place input-with-value" id="v_email">
+												<span class="input-clear-button"></span>
+											</div>
+											<label class="lbl" style="color:red;" for="" id="lblemail"></label>
+										</div>
+									</div>
+								</li>
+
+								
+
+								<li>
+									<div class="item-content item-input">
+										<div class="item-inner">
+											<div class="item-title item-label">*Contraseña</div>
+											<div class="item-input-wrap">
+												<div class="cambio1"></div>
+												<input type="password" name="v_contra1"  placeholder="Contraseña" id="v_contra1" class="place input-with-value" style="float: left;width: 90%;" onkeyup="CoincidirContra2('v_contra1','v_contra2');Contarletrasr('v_contra1','ojito1');">
+													
+												<span style="    color: #92918d;
+                                                          float: left;
+                                                          width: 8%;
+                                                          height: 30px;
+                                                      margin-top: .4em;
+                                                      display: none;" 
+                                                      onclick="CambiarAtributo1('v_contra1')" class="ojito1 icon material-icons material-icons-outlined">
+                                                        remove_red_eye
+                                                        </span>
+
+											</div>
+											<label class="lbl" style="color:red;" for="" id="lblcontra1"></label>
+										</div>
+									</div>
+								</li>
+								<li>
+									<div class="item-content item-input">
+										<div class="item-inner">
+											<div class="item-title item-label">*Confirmar contraseña</div>
+											<div class="item-input-wrap">
+											<div class="cambio2"></div>
+
+												<input type="password" name="v_contra2" placeholder="Confirmar contraseña" style="float: left;width: 90%;" id="v_contra2" onkeyup ="CoincidirContra('v_contra1','v_contra2');Contarletrasr('v_contra2','ojito2');" class="place input-with-value">
+
+													<span style="    color: #92918d;
+                                                          float: left;
+                                                          width: 8%;
+                                                          height: 30px;
+                                                      margin-top: .4em;
+                                                      display: none;" 
+                                                      onclick="CambiarAtributo2('v_contra2')" class="ojito2 icon material-icons material-icons-outlined">
+                                                        remove_red_eye
+                                                        </span>
+											</div>
+											<label class="lbl"  for="" id="lblcontra2" style="color:red;"></label>
+										</div>
+									</div>
+								</li>
+								<div id="respuesta" style="margin-left: 1em;"></div>
+								<li>
+									<div class="item-content item-input">
+										
+
+									</div>
+								</li>
+
+
+							</ul>
+						</form>
+					<div class="block">
+						
+
+						<div class="block block-strong row">
+							
+						<div class="col"></div>
+						</div>
+
+					</div>
+				</div>
+			</div>
+
+
+
+
+
+
+		</div>
+
+		
+	</div>
+
+
+	<!-- <div class="fab fab-extended fab-center-bottom color-red">
+   <button type="button"  class="button fill-form-from-data botones botonesredondeado" onclick="GuardarPerfil()" style="width: 14em;
+    margin-left:auto;margin-right: auto;font-weight: bold;">Guardar</button>
+  </div> -->
+
+   <div class="fab fab-right-bottom" style="bottom: 5em;">
+     <a   onclick="GuardarDatosacceso()" class="guardarboton">
+       <span class="material-icons">
+        save
+        </span>
+    </a>
+    </div>
+
+
+	 <div class="fab fab-right-top ">
+    <a  class="regresar" href="/miperfil/" >
+      <i class="icon f7-icons if-not-md">arrow_left</i>
+      <i class="icon material-icons md-only">arrow_left</i>
+    </a>
+   
+  </div>
+
+	<style>
+
+
+
+		
+			</style>
+

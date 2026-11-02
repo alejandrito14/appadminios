@@ -1,0 +1,293 @@
+<div class="page" data-name="inicio">
+  <div class="navbar colornavbar" style="">
+    <div class="navbar-inner">
+      <div class="left" >
+        <a href="#" style="color: #fefefe!important" class="link icon-only panel-open" data-panel="left">
+          <i class="icon f7-icons ios-only">menu</i>
+          <i class="icon material-icons md-only">menu</i>
+        </a>
+      </div>
+      <div class="title sliding  w-100" style="left: 8.5px;">
+
+
+      </div>
+
+      <div class="right">
+        <!--   <a  style="color: #fefefe!important" class=""  href="/carrito/" >
+                <i class="icon material-icons ios-only">shopping_cart</i>
+                <i class="icon material-icons md-only">shopping_cart</i>
+                <span class="badge1">0</span>
+
+                <span class="if-not-md"></span>
+
+            </a> -->
+      </div>
+      <div class="title sliding">
+        <figure class="logo-title"></figure></div>
+
+        <form data-search-container=".components-list" data-search-in="a" class="searchbar searchbar-expandable searchbar-components searchbar-init bordesredondeados">
+          <div class="searchbar-inner">
+            <div class="searchbar-input-wrap">
+              <input type="search" placeholder="Search components" />
+              <i class="searchbar-icon"></i>
+              <span class="input-clear-button"></span>
+            </div>
+            <span class="searchbar-disable-button">Cancel</span>
+          </div>
+        </form>
+      </div>
+    </div>
+
+     <div class="toolbar estilosto" >
+    <div class="toolbar-inner">
+       <!--  <a href="/inicio/" class="menuabajo" >
+          <i class="icon material-icons material-icons-outlined" style="color:#15496e;">apps</i>
+            <span class="tabbar-label letraicono">Inicio</span>
+        </a> -->
+        <a href="/miperfil/" class="menuabajo menuoculto">
+           <i class="icon material-icons " style="color:black;">person_pin</i>
+           <span class="tabbar-label  letraicono">Mi cuenta</span></a>
+        <a href="/pedidos/" class="menuabajo menuoculto">
+           <i class="icon material-icons ios-only  " style="color: #f1853c;">shopping_cart</i>
+           <i class="icon material-icons md-only " style="color: #f1853c;">shopping_cart</i>
+           <span class="tabbar-label  letraicono">Pedidos</span></a>
+
+        <a href="/estatuspedidos/" class="menuabajo menuoculto">
+           <i class="icon material-icons material-icons-outlined" style="color: red;">local_parking</i>
+            <span class="tabbar-label  letraicono">Estatus</span></a>
+
+             <a href="/notificacion/" class="menuabajo">
+           <i class="icon material-icons material-icons-outlined" style="color: red;">notifications</i>
+            <span class="badge6"></span>
+
+            <span class="tabbar-label  letraicono">Notificaciones</span></a>
+
+
+
+          <a class="menuabajo" onClick="salir_app();">
+           <i class="icon material-icons material-icons-outlined" style="color: #1f5004!important">exit_to_app</i>
+            <span class="tabbar-label  letraicono">Salir</span></a>
+
+
+    </div>
+</div>
+    <div class="page-content ptr-content ptr-content-totales">
+     <!--  <div class="ptr-preloader">
+        <div class="preloader"></div>
+        <div class="ptr-arrow"></div>
+      </div>  -->
+      <div class="row">
+
+
+
+        <div class="col">
+          <div class="block">
+
+
+            <div class="list no-hairlines">
+            
+
+                  <div class="list media-list">
+
+
+                     <!--  <h3 style="text-align: center;">¡Hola <span id="nombreusuario"></span>!</h3> -->
+
+             <div style="text-align: center;" class="bienvenida" id="nombreusuario">¡Hola!</div>
+
+
+                    <div style="text-align: center;    font-size: 16px;
+    font-weight: bold;">Escoge una sucursal</div>
+                     
+                      <!-- <div class="block-title" style="font-size: 17px;font-weight: bold;padding-left: 1em;"></div>
+ -->
+                       <form class="searchbar bordesredondeados" style="background: #ffffff!important;">
+                        <div class="searchbar-inner">
+                          <div class="searchbar-input-wrap">
+                            <input type="search" placeholder="Buscar sucursal" id="buscador3" onkeyup="FiltrarPorNombreSucursal()"  style="font-size: 16px;" />
+                            <i class="searchbar-icon"></i>
+                            <span class="input-clear-button"></span>
+                          </div>
+                          <span class="searchbar-disable-button if-not-aurora">Cancel</span>
+                        </div>
+                      </form>
+
+                      <div id="listadosucursales" style="margin-bottom:4em;"></div>
+
+                     <!--   <div class="card demo-facebook-card">
+                        <div class="card-header">
+                          <div class="demo-facebook-avatar">
+                        </div>
+                        <div class="card-content"> <img src="https://cdn.framework7.io/placeholder/nature-1000x700-8.jpg"
+                            width="100%" /></div>
+                        <div class="card-footer">
+                          NOMBRE
+                        </div>
+                      </div>
+ -->
+                      <!--   <ul id="listadocategorias">
+                          <li>
+                            <a href="#" class="item-link item-content">
+                              <div class="item-media"><img src="https://cdn.framework7.io/placeholder/people-160x160-1.jpg"
+                                width="80" /></div>
+                                <div class="item-inner">
+                                  <div class="item-title-row">
+                                    <div class="item-title">Yellow Submarine</div>
+                                    <div class="item-after">$15</div>
+                                  </div>
+                                  <div class="item-subtitle">Beatles</div>
+                                  <div class="item-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla sagittis
+                                    tellus ut turpis condimentum, ut dignissim lacus tincidunt. Cras dolor metus, ultrices condimentum
+                                    sodales sit amet, pharetra sodales eros. Phasellus vel felis tellus. Mauris rutrum ligula nec
+                                  dapibus feugiat. In vel dui laoreet, commodo augue id, pulvinar lacus.</div>
+                                </div>
+                              </a>
+                            </li> 
+
+                          </ul> -->
+                        </div>
+                        </div>
+                      </div>
+
+                    <div style="width: 400px;"></div>
+                     
+           <!--  <div class="col"><a class="button convert-form-to-data link back"  style="background: #15496e;color: #fefefe;">CANCELAR</a></div>
+            <div class="col"><a class="button fill-form-from-data" onclick="Registrar()" style="background: #15496e;color: #fefefe;">REGISTRAR</a></div> -->
+         
+
+        </div>
+      </div>
+    </div>
+
+
+
+
+
+
+   <!--    <div class="swiper-container swiper-init demo-swiper">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">Slide 1</div>
+          <div class="swiper-slide">Slide 2</div>
+          <div class="swiper-slide">Slide 3</div>
+          <div class="swiper-slide">Slide 4</div>
+          <div class="swiper-slide">Slide 5</div>
+          <div class="swiper-slide">Slide 6</div>
+          <div class="swiper-slide">Slide 7</div>
+          <div class="swiper-slide">Slide 8</div>
+          <div class="swiper-slide">Slide 9</div>
+          <div class="swiper-slide">Slide 10</div>
+        </div>
+      </div> -->
+
+
+
+
+
+        <!-- <div class="list media-list">
+              <ul>
+                <li>
+                  <a href="/detalledoctor/" class="item-link item-content">
+                    <div class="item-media"><img src="https://cdn.framework7.io/placeholder/people-160x160-1.jpg" width="80"/></div>
+                    <div class="item-inner">
+                      <div class="item-title-row">
+                        <div class="item-title">Yellow Submarine</div>
+                        <div class="item-after">$15</div>
+                    </div>
+                    <div class="item-subtitle">Beatles</div>
+                    <div class="item-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla sagittis tellus ut turpis condimentum, ut dignissim lacus tincidunt. Cras dolor metus, ultrices condimentum sodales sit amet, pharetra sodales eros. Phasellus vel felis tellus. Mauris rutrum ligula nec dapibus feugiat. In vel dui laoreet, commodo augue id, pulvinar lacus.</div>
+                </div>
+            </a>
+        </li>
+        <li>
+          <a href="/detalledoctor/" class="item-link item-content">
+            <div class="item-media"><img src="https://cdn.framework7.io/placeholder/people-160x160-2.jpg" width="80"/></div>
+            <div class="item-inner">
+              <div class="item-title-row">
+                <div class="item-title">Don't Stop Me Now</div>
+                <div class="item-after">$22</div>
+            </div>
+            <div class="item-subtitle">Queen</div>
+            <div class="item-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla sagittis tellus ut turpis condimentum, ut dignissim lacus tincidunt. Cras dolor metus, ultrices condimentum sodales sit amet, pharetra sodales eros. Phasellus vel felis tellus. Mauris rutrum ligula nec dapibus feugiat. In vel dui laoreet, commodo augue id, pulvinar lacus.</div>
+        </div>
+    </a>
+    </li>
+    <li>
+      <a href="/detalledoctor/" class="item-link item-content">
+        <div class="item-media"><img src="https://cdn.framework7.io/placeholder/people-160x160-3.jpg" width="80"/></div>
+        <div class="item-inner">
+          <div class="item-title-row">
+            <div class="item-title">Billie Jean</div>
+            <div class="item-after">$16</div>
+        </div>
+        <div class="item-subtitle">Michael Jackson</div>
+        <div class="item-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla sagittis tellus ut turpis condimentum, ut dignissim lacus tincidunt. Cras dolor metus, ultrices condimentum sodales sit amet, pharetra sodales eros. Phasellus vel felis tellus. Mauris rutrum ligula nec dapibus feugiat. In vel dui laoreet, commodo augue id, pulvinar lacus.</div>
+    </div>
+    </a>
+    </li>
+    </ul>
+  </div> -->
+
+
+  <br>
+
+   <!-- <div class="fab fab-right-bottom iconopedido" style="padding-bottom: 5em;" >
+    <a  class="link pedidospendientes" style="background: #ed6a41" href="/estatuspedidos/">
+      P
+     <span class="badge2">0</span>
+
+    </a>
+   
+  </div>
+
+   <div class="fab fab-right-bottom iconocarrito"  >
+    <a  class="link" style="background: #ed6a41" href="/carrito/">
+      <i class="icon material-icons if-not-md">shopping_cart</i>
+      <i class="icon material-icons md-only">shopping_cart</i>
+     <span class="badge1">0</span>
+
+    </a>
+   
+  </div> -->
+
+
+  
+
+</div>
+
+
+</div>
+
+<style>
+  .demo-swiper .swiper-slide {
+    font-size: 25px;
+    font-weight: 300;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #fff;
+    color: #000;
+  }
+
+  .demo-swiper .swiper-slide {
+    box-sizing: border-box;
+    border: 1px solid #ddd;
+    background: #fff;
+  }
+
+  .demo-swiper {
+    margin: 0px 0 35px;
+    font-size: 18px;
+    height: 120px;
+  }
+
+  .demo-swiper.demo-swiper-auto .swiper-slide {
+    width: 85%;
+  }
+
+  .demo-swiper.demo-swiper-auto .swiper-slide:nth-child(2n) {
+    width: 70%;
+  }
+
+  .demo-swiper.demo-swiper-auto .swiper-slide:nth-child(3n) {
+    width: 30%;
+  }
+</style>

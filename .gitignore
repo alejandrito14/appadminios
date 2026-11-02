@@ -1,0 +1,50 @@
+# Dependencias
+node_modules/
+
+# Archivos generados por Cordova
+/platforms/
+/plugins/
+/hooks/
+
+# Salidas de compilación
+/build/
+/dist/
+/out/
+/ant-build/
+/coverage/
+*.apk
+*.aab
+*.ipa
+*.xcarchive/
+*.dSYM/
+
+# Archivos generados por Android/Gradle
+.gradle/
+local.properties
+*.class
+
+# Archivos generados por Xcode/CocoaPods
+DerivedData/
+Pods/
+podspecs/
+*.xcuserstate
+xcuserdata/
+
+# Archivos temporales del sistema y del editor
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+*.swp
+*.swo
+.vscode/
+
+# Logs y archivos locales
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Salidas compiladas de Firebase Functions
+/functions/lib/
+/functions/typings/

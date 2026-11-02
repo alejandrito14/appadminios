@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, minimum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="theme-color" content="#2196f3">
+
+<meta http-equiv="Content-Security-Policy" content="default-src *;
+   img-src * 'self' data: https:; script-src 'self' 'unsafe-inline' 'unsafe-eval' *;
+   style-src  'self' 'unsafe-inline' *">
+
+
+  <title>IS-U ORDER ADMIN</title>
+  <link rel="stylesheet" href="css/framework7.min.css">
+    
+  <!-- Custom style  -->    
+  <link rel="stylesheet" href="css/app.css">
+  <link rel="apple-touch-icon" href="img/f7-icon-square.png">
+  <link rel="icon" href="img/f7-icon.png">
+   <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBI-XaZRFtjHqMRdnUJnRtnkB6yxTVUfTo"></script>
+
+</head>
+<body >
+    <div id="mobileux" class="sidebar-fill color-theme-green">
+        <div class="statusbar"></div>
+        <!-- left menu code  -->
+        <div class="panel panel-left panel-cover" style="background: #eb5d35;">
+          <div class="page" >
+            <div class="page-content pagecontenido" >
+              <a href="/miperfil/" class="block media-block panel-close">
+                  <figure>
+                      <img src="img/icon-usuario.png" alt="" id="imagenusuario">  
+                  </figure>
+                  <div class="media-content">
+                      <div class="media-block-title">
+                          <small></small>
+                      </div>
+                  </div>
+              </a>
+                <div class="clear"></div>
+              <div class="list links-list">
+                <ul class="accordion-list">
+<!--                    <li class="accordion-item" style="display: none">
+                        <a href="" class="item-link item-content">
+                            <div class="item-title">    
+                                <i class="icon f7-icons ios-only">menu</i>
+                                <i class="icon material-icons md-only">menu</i>
+                                Menu
+                            </div>                        
+                        </a>
+                        <div class="accordion-item-content">
+                            <a href="#" class="panel-open link" data-panel="left">
+                             Menu Overlay (This)
+                            </a>
+                            <a href="#" class="panel-open link" data-panel="right">
+                             Push Content
+                            </a>
+                            <a href="#" class="panel-close link popup-open" data-popup=".popup-fullmenu">
+                             Full Screen
+                            </a>
+                        </div>
+                    </li>-->
+                  <li>
+                      <a href="/inicio/" class="panel-close">
+                          <div class="item-title"> 
+                              <i class="icon f7-icons ios-only">home</i>
+                              <i class="icon material-icons md-only">home</i>Inicio
+                          </div>
+                      </a>
+                  </li>
+                 <!--  <li>
+                      <a href="/miperfil/" class="panel-close">
+                          <div class="item-title"> 
+                              <i class="icon f7-icons ios-only">world</i>
+                              <i class="icon material-icons md-only">person_pin</i> Mi perfil
+                          </div>
+                      </a>
+                  </li> 
+
+                  <li>
+                      <a href="/pedidos/" class="panel-close">
+                          <div class="item-title" > 
+                               <i class="icon material-icons ios-only" style="color: #f1853c;">shopping_cart</i>
+                                <i class="icon material-icons md-only" style="color: #f1853c;">shopping_cart</i>
+                                Pedidos
+
+                          </div>
+                      </a>
+                  </li>
+
+                   <li>
+                      <a href="/estatuspedidos/" class="panel-close">
+                          <div class="item-title" > 
+                               <i class="icon material-icons ios-only" style="color: red;">P</i>
+                                <i class="icon material-icons md-only" style="color: red;">P</i>
+                                Estatus de pedidos
+
+                          </div>
+                      </a>
+                  </li> -->
+
+                  <!--  <li>
+                      <a href="/aviso/" class="panel-close">
+                          <div class="item-title"> 
+                              <i class="icon f7-icons ios-only">world</i>
+                              <i class="icon material-icons md-only">person_pin</i> 
+                              Aviso de privacidad
+                          </div>
+                      </a>
+                  </li>  -->
+                 <!--  <li>
+                      <a href="/doctosmenu/" class="panel-close">
+                          <div class="item-title"> 
+                              <i class="icon f7-icons ios-only">document_text</i>
+                              <i class="icon material-icons md-only">filter_none</i> NUEVA CITA
+                          </div>
+                      </a>
+                  </li> -->
+                 <!-- <li>
+                      <a href="/profile/" class="panel-close">
+                          <div class="item-title"> 
+                              <i class="icon f7-icons ios-only">person</i>
+                              <i class="icon material-icons md-only">person</i> User Profile
+                          </div>
+                      </a>
+                  </li>
+                  <li>
+                      <a href="/aboutus/" class="panel-close">
+                          <div class="item-title"> 
+                              <i class="icon f7-icons ios-only">bolt</i>
+                              <i class="icon material-icons md-only">domain</i> About
+                          </div>
+                      </a>
+                  </li>       
+                  <li>                  
+                      <a href="/color-themes/" class="panel-close">
+                          <div class="item-title"> 
+                              <i class="icon f7-icons ios-only">keyboard_fill</i>
+                              <i class="icon material-icons md-only">format_color_fill</i> Color Scheme
+                          </div>
+                      </a>
+                  </li>       
+                    <li>
+                        <a href="/load-something-that-doesnt-exist/" class="panel-close">
+                            <div class="item-title">                             
+                                <i class="icon f7-icons ios-only">info_fill</i>
+                                <i class="icon material-icons md-only">warning</i> Default Route (404)
+                            </div>
+                        </a>
+                    </li> -->    
+                </ul>
+
+              </div>        
+              <div class="block">
+                <a href="#" class="col button button-outline button-round-0 color-white panel-close" onClick="salir_app();">Salir</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- left menu code  -->
+      
+        <!-- right menu code  -->
+        <div class="panel panel-right panel-reveal">
+          <div class="view view-init view-right" name="right" data-url="/">
+            <div class="page " >
+              <div class="navbar">
+                <div class="navbar-inner sliding">
+                  <div class="title">Right Panel</div>
+                </div>
+              </div>
+              <div class="page-content">
+                <div class="block">
+                  <p>This is a right side panel. You can close it by clicking outsite or on this link: <a href="#" class="panel-close">close me</a>. You can put here anything, even another isolated view.</p>
+                </div>
+                <div class="block-title">Panel Navigation</div>
+                <div class="list links-list">
+                  <ul>
+                    <li><a href="/panel-right-1/">Right panel page 1</a></li>
+                    <li><a href="/panel-right-2/">Right panel page 2</a></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- right menu code  -->
+
+
+
+      
+        <div class="view view-main view-init ios-edges" data-url="/">
+            <div class="page" data-name="index">
+            <div class="background" style="background:#e4e6e9"></div>
+            <div class="page-content login-page">
+
+
+                <!-- <div class="block">
+                   <br>
+                   <br>
+                    <h1 class="login-title"></h1>
+                </div> -->
+                <div class="tabscontainer" style="padding-top: 1.5em;" >
+                    <div class="toolbar tabbar" style="display: none">
+                        <div class="toolbar-inner">
+                          <a href="#tab-1" class="tab-link tab-link-active">Sign in</a>
+                          <a href="#tab-2" class="tab-link">Sign Up</a>
+                        </div>
+                    </div>
+                    <div class="tabs-animated-wrap">
+
+                        <div class="row" style="width: 320px;
+                                        height: 340px;
+                                        margin-bottom: 1em;
+                                        margin: auto;">
+                          <img class="profile-img" id="imagenlogo" src="" alt="" style="width: 300px;
+                                    border-radius: 40px;
+                                    margin: auto;">
+
+
+                        </div>
+                        <div class="tabs">
+                          <div id="tab-1" class="page-content tab tab-active">
+                            <!-- <div class="row" style="    padding-bottom: 1em;">
+                                <div class="col">
+
+                                    
+
+                                    <div class="list no-hairlines-md inputs-logins" style="background: #f7f7f7;border-radius: 10%;">
+
+                                      <br>
+                                      <div class="" style="text-align: center;color: #f1853c;font-size: 18px;font-weight: bold;" id="nombrenegocio">IS-MARKET</div>
+                                        <div class="item-media">
+
+                                             <img class="profile-img" id="imagenlogo" src="" alt="" style="width: 80%;margin: auto;">
+                                        </div>
+                                       
+                                         
+                                    </div>
+                                </div>
+
+                         
+                            </div> -->
+
+
+                            <div class="row" style="padding-top: 1em;">
+                              <div class="col">
+                                
+                                <div class="list no no-hairlines-md inputs-logins" style="background: #f7f7f7;    border-radius: 2em;">
+                                  <ul>
+                                            <li class="item-content item-input">
+                                                <div class="item-media">
+                                                    <i class="icon f7-icons ios-only">lock_slash_fill</i>
+                                                    <i class="icon material-icons md-only">vpn_key</i>
+                                                </div>
+                                                <div class="item-inner">
+                                                    <div class="item-input-wrap">
+                                                    <input id="v_codigo" name="v_codigo" type="text" placeholder="Cod. servicio">
+                                                    <span class="input-clear-button"></span>
+                                                    </div>
+                                                </div>
+                                            </li>
+
+
+                                            <li class="item-content item-input">
+                                                <div class="item-media">
+                                                    <i class="icon f7-icons ios-only">person</i>
+                                                    <i class="icon material-icons md-only">person</i>
+                                                </div>
+                                                <div class="item-inner">
+                                                    <div class="item-input-wrap">
+                                                    <input id="v_usuario" name="v_usuario" type="text" placeholder="Usuario">
+                                                    <span class="input-clear-button"></span>
+                                                    </div>
+                                                </div>
+                                            </li>
+                                            <li class="item-content item-input" >
+                                                <div class="item-media">
+                                                    <i class="icon f7-icons ios-only">lock</i>
+                                                    <i class="icon material-icons md-only">lock</i>
+                                                </div>
+
+                                                <div class="item-inner" >
+                                                    <div class="item-input-wrap">
+                                                        <div id="cambiar"></div>
+                                                        <input onkeyup="Contarletras('v_clave')" type="password" placeholder="Contraseña" id="v_clave" name="v_clave" style="float: left;width: 90%;">
+                                                      
+                                                        <span style="    color: #92918d;
+                                                          float: left;
+                                                          width: 10%;
+                                                          height: 30px;
+                                                      margin-top: .4em;
+                                                      display: none;" 
+                                                      onclick="CambiarAtributo('v_clave')" class="ojito icon material-icons material-icons-outlined">
+                                                        remove_red_eye
+                                                        </span>
+                                                        
+                                                    </div>
+                                                </div>
+                                            </li>
+                                               
+
+
+                                        </ul>
+                                </div>
+                              </div>
+                            </div>
+
+                            <div class="" style="margin-top: 1em;    list-style: none;
+    font-size: 18px;
+    margin-bottom: 2em;  ">
+                              <ul style="list-style: none;">
+                                  <li class="item-content item-input" >
+                                               
+
+                                                <div class="item-inner" >
+                                                  <div class="row">
+
+                                                    <div class=""></div>
+                                                    <div class="">
+                                                        
+                                                    </div>
+                                                    <div class="col">
+                                                      
+                                                    <input type="checkbox" name="mantenersession" id="mantenersession" checked="" style="
+                                                        float: left;
+                                                    "><div style="color: #a09f9a;font-size: 16px;margin-left:2em; "> Mantener la sesión iniciada</div>
+                                                    </div>
+                                                  </div>
+                                                  
+                                                </div>
+                                            </li>
+
+                              </ul>
+                            </div>
+                            <div class="row" style="margin-top: -1em;">
+
+                               <!--  <div class="col-50">
+                                  
+                                  <a href="/registrarse/" style="background: #a6a6a6;" class="col col-50 button gradient signinbuttn md-elevation-6"  >REGISTRARSE</a>
+
+                                </div> -->
+                                <div class="col-100 " style=""><a style="" class="col col-50 button gradient signinbuttn md-elevation-6 botonesredondeado botones" onclick="validar_login()" >Ingresar</a></div>
+
+
+                                 
+
+                            <!--   <div class="col-100" style="">
+
+                                <a href="/recuperar/" class="button color-white col" style="color: #a09f9a!important">¿Olvidaste tu contraseña?</a>
+
+                  
+
+
+                              </div>
+ -->
+<!-- 
+                              <div class="col-100" style="">
+                                
+                                 <a href="/registrarse/" class="button color-white col" style="color: #a09f9a!important;    line-height: 1em!important;">¿Aún no tienes cuenta? Regístrate</a>
+                               </div> -->
+                            </div>
+                              <p style="text-align: center;font-size: 9px;color: #000000; margin: 1em;">IS-U ORDER Versión  <span id="versionapp"></span></p>  
+                             
+                              <p style="text-align: center;font-size: 9px;color: #a6a6a6; ">Innovative Software Services 2021</p> 
+                              <p style="text-align: center;font-size: 9px;color: #a6a6a6">Copyright © todos los derechos reservados.</p>
+                             
+                             <p  style="text-align: center;font-size: 9px;"><a style="color:#f1853c!important;" href="/aviso/">Aviso de privacidad</a></p> 
+                            
+                              <br>
+
+
+                          </div>
+
+                          <div id="tab-2" class="page-content tab">
+                           <div class="row">
+                                <div class="col">
+                                    <div class="list no-hairlines-md inputs-logins">
+                                         <ul>
+                                            <li class="item-content item-input">
+                                                <div class="item-media">
+                                                    <i class="icon f7-icons ios-only">person</i>
+                                                    <i class="icon material-icons md-only">person</i>
+                                                </div>
+                                                <div class="item-inner">
+                                                    <div class="item-input-wrap">
+                                                    <input type="text" placeholder="Phone Number" value="+91 ">
+                                                    <span class="input-clear-button"></span>
+                                                    </div>
+                                                </div>
+                                            </li>
+                                            <li class="item-content item-input">
+                                                <div class="item-media">
+                                                    <i class="icon f7-icons ios-only">lock</i>
+                                                    <i class="icon material-icons md-only">lock</i>
+                                                </div>
+                                                <div class="item-inner">
+                                                    <div class="item-input-wrap">
+                                                        <input type="password" placeholder="Your password" >
+                                                        <span class="input-clear-button"></span>
+                                                    </div>
+                                                </div>
+                                            </li>
+                                            <li class="item-content item-input">
+                                                <div class="item-media">
+                                                    <i class="icon f7-icons ios-only">lock</i>
+                                                    <i class="icon material-icons md-only">lock</i>
+                                                </div>
+                                                <div class="item-inner">
+                                                    <div class="item-input-wrap">
+                                                        <input type="password" placeholder="Confirm password">
+                                                        <span class="input-clear-button"></span>
+                                                    </div>
+                                                </div>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-50"></div>
+                                <div class="col-50"><a href="/verification/"  class="col col-50 button gradient signinbuttn md-elevation-6">Sign Up</a></div>
+                            </div>
+                          </div>
+                        </div>
+                    </div>                
+                </div>
+            </div>
+        </div>        
+        </div>
+
+
+
+
+    
+        <!-- full screen menu code  -->
+        <div class="popup popup-fullmenu">
+            <div class="view">
+                <div class="page">
+                    <div class="page-content fullscreen-menu">
+                        <a href="" class="popup-close color-white link closebutton"><i class="icon f7-icons">close</i></a>
+                        <a href="/profile/" class="block user-fullmenu popup-close">
+                          <figure>
+                              <img src="img/user1.png" alt="">  
+                          </figure>
+                          <div class="media-content">
+                              <h3>John Doe<br><small>India</small></h3>
+                          </div>
+                        </a>
+                        <div class="block">
+                            <div class="menulist">
+                                <ul>
+                                    <li>
+                                          <a href="/homepage/" class="popup-close">
+                                              <div class="item-title"> 
+                                                  <i class="icon f7-icons ios-only">home</i>
+                                                  <i class="icon material-icons md-only">home</i> Home
+                                              </div>
+                                          </a>
+                                    </li>
+                                    
+                                    <li>
+                                          <a href="/locations/" class="popup-close">
+                                              <div class="item-title"> 
+                                                  <i class="icon f7-icons ios-only">world</i>
+                                                  <i class="icon material-icons md-only">person_pin</i> Locations
+                                              </div>
+                                          </a>
+                                    </li>
+                                    
+                                    <li>
+                                          <a href="/locationdetails/" class="popup-close">
+                                              <div class="item-title"> 
+                                                  <i class="icon f7-icons ios-only">document_text</i>
+                                                  <i class="icon material-icons md-only">filter_none</i> Details
+                                              </div>
+                                          </a>
+                                      </li>
+                                      <li>
+                                          <a href="/profile/" class="popup-close">
+                                              <div class="item-title"> 
+                                                  <i class="icon f7-icons ios-only">person</i>
+                                                  <i class="icon material-icons md-only">person</i> Profile
+                                              </div>
+                                          </a>
+                                      </li>
+                                      <li>
+                                          <a href="/aboutus/" class="popup-close">
+                                              <div class="item-title"> 
+                                                  <i class="icon f7-icons ios-only">bolt</i>
+                                                  <i class="icon material-icons md-only">domain</i> About
+                                              </div>
+                                          </a>
+                                      </li>      
+                                </ul>
+                            </div>   
+                        </div>
+                        <br>
+                        <div class="block text-center">                           
+                            <a href="#" class="button-round button button-outline color-white popup-close autowidthbtn">Logout</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>      
+        <!-- full screen menu code  -->
+    </div>
+
+   
+
+    <script type="text/javascript" src="cordova.js"></script>
+    <script type="text/javascript" src="js/jquery-2.1.3.min.js"></script>
+    <script type="text/javascript" src="js/stacktrace.min.js"></script>
+    <script type="text/javascript" src="js/config.js"></script>
+    <script type="text/javascript" src="js/index.js"></script>
+
+    <!-- jquery -->
+
+     <script src="js/framework7.min.js"></script>
+
+    <!-- sparklines js -->
+    <script src="js/jquery.sparkline.min.js"></script>
+    <!-- app js -->
+     <script src="js/routes.js"></script>  
+
+    <script src="js/app.js"></script>
+    <script src="js/fn_Funciones.js"></script>
+    <script src="js/fn_sucursales.js"></script>
+
+    <script src="js/login.js"></script>
+    <script src="js/fn_confi.js"></script>
+    <script src="js/registro.js"></script>
+    <script src="js/mayusculas.js"></script>
+    <script src="js/coincidir.js"></script>
+    <script src="js/fotoperfil.js"></script>
+    <script src="js/validacion.js"></script>
+    <script src="js/pagos.js"></script>
+    <script src="js/recuperar.js"></script>
+    <script src="js/torneos.js"></script>
+    <script src="js/subirpago.js"></script>
+    <script src="js/fn_perfil.js"></script>
+    <script src="js/fn_actualizardatos.js"></script>
+    <script src="js/fn_home.js"></script>
+    <script src="js/fn_detallecategoria.js"></script>
+    <script src="js/fn_detallepaquete.js"></script>
+    <script src="js/codigopostal.js"></script>
+
+    <script src="js/fn_continuar.js"></script>
+    <script src="js/fn_nuevadireccion.js"></script>
+    <script src="js/fn_detallepedido.js"></script>
+    <script src="js/fn_pedidos.js"></script>
+    <script src="js/fn_estatuspedidos.js"></script>
+    <script src="js/fn_notificacion.js"></script>
+
+    <script type="text/javascript">
+      /*$(document).ready(function(){
+   intervalo=setInterval(estatuspedidos,1000);
+
+    });*/
+    </script>
+
+    <script type="text/javascript">
+
+      var cambiar=1;
+      function Contarletras(elemento) {
+        var longitud=$("#"+elemento).val().length;
+
+        if (longitud>0) {
+
+          $(".ojito").css('display','block');
+
+        }else{
+
+        $(".ojito").css('display','none');
+   
+        }
+
+      }
+
+      function CambiarAtributo(elemento) {
+
+
+        if (cambiar==1) {
+
+           var valor= $('#'+elemento).val();
+             $('#'+elemento).remove();
+            var html=`<input onkeyup="Contarletras('v_clave')" type="text" placeholder="Contraseña" id="v_clave" name="v_clave" style="float: left;width: 90%;" value="`+valor+`">`;
+
+            $("#cambiar").html(html);
+
+          cambiar=2;
+
+        }else{
+              
+             var valor= $('#'+elemento).val();
+             $('#'+elemento).remove();
+
+            $("#cambiar").html(''); 
+
+           var html=`<input onkeyup="Contarletras('v_clave')" type="password" placeholder="Contraseña" id="v_clave" name="v_clave" style="float: left;width: 90%;" value="`+valor+`">`;
+           
+
+            $("#cambiar").html(html); 
+            cambiar=1;
+        }
+        
+
+      }
+    </script>
+    
+ <!--    <script src="js/fn_torneos.js"></script>
+    <script src="js/fn_detalletorneo.js"></script>
+    <script src="js/fn_detallejuego.js"></script> -->
+
+</body>
+</html>

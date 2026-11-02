@@ -1,0 +1,216 @@
+<div class="page" data-name="detallejuego">
+  <div class="navbar colornavbar" style="">
+    <div class="navbar-inner">
+      <div class="left" >
+        <a href="#" style="color: #fefefe!important" class="link icon-only panel-open" data-panel="left">
+          <i class="icon f7-icons ios-only">menu</i>
+          <i class="icon material-icons md-only">menu</i>
+        </a>
+      </div>
+
+      <div class="title sliding  w-100">
+
+
+     </div>
+
+     <div class="right" >
+       <a  style="color: #fefefe!important"  href="/detalletorneo/" >
+        <i class="icon f7-icons ios-only">arrow_left</i>
+        <i class="icon material-icons md-only">arrow_left</i>
+        <span class="if-not-md"></span>
+
+      </a>
+
+    </div>
+    <div class="title sliding">
+      <figure class="logo-title"></figure></div>
+
+     
+    </div>
+  </div>
+  <div class="page-content ptr-content ptr-content-totales">
+
+    
+    <div class="row">
+      <div class="col">
+        <div class="block">
+          <form class="list" id="my-form">
+
+           <h3 class=""><span id="nombretorneo"></span></h3>
+
+           <h3>JUEGO</h3>
+            <div class="list media-list">
+            <div id="detallejuegoid">
+
+
+
+
+            </div>
+
+            <div id="resultadomarcadores"></div>
+          </div>
+
+
+
+          </form>
+
+           <div class="block block-strong row">
+        <div class="col"><a class="button convert-form-to-data "  href="/detalletorneo/" style="background: #15496e;color: #fefefe;">CERRAR</a></div>
+            <div class="col"><a class="button popup-open" href="#" data-popup=".popup-about" style="background: #15496e;color: #fefefe;">MARCADOR</a>
+
+            </div> 
+          </div>
+
+          
+      <div class="list media-list">
+        <h3 style="color:#df6e16;">EQUIPO 1</h3>
+        <ul id="player1">
+          <!-- <li>
+            <a href="#" class="item-link item-content">
+              <div class="item-media"><img src="img/torneo.png"
+                  width="80" /></div>
+              <div class="item-inner">
+                <div class="item-title-row">
+                  <div class="item-title">Yellow Submarine</div>
+                  <div class="item-after">$15</div>
+                </div>
+                <div class="item-subtitle">Beatles</div>
+                <div class="item-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla sagittis
+                  tellus ut turpis condimentum, ut dignissim lacus tincidunt. Cras dolor metus, ultrices condimentum
+                  sodales sit amet, pharetra sodales eros. Phasellus vel felis tellus. Mauris rutrum ligula nec
+                  dapibus feugiat. In vel dui laoreet, commodo augue id, pulvinar lacus.</div>
+              </div>
+            </a>
+          </li> -->
+          
+        </ul>
+        <h3 style="color:#df6e16;">EQUIPO 2</h3>
+
+          <ul id="player2">
+          <!-- <li>
+            <a href="#" class="item-link item-content">
+              <div class="item-media"><img src="img/torneo.png"
+                  width="80" /></div>
+              <div class="item-inner">
+                <div class="item-title-row">
+                  <div class="item-title">Yellow Submarine</div>
+                  <div class="item-after">$15</div>
+                </div>
+                <div class="item-subtitle">Beatles</div>
+                <div class="item-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla sagittis
+                  tellus ut turpis condimentum, ut dignissim lacus tincidunt. Cras dolor metus, ultrices condimentum
+                  sodales sit amet, pharetra sodales eros. Phasellus vel felis tellus. Mauris rutrum ligula nec
+                  dapibus feugiat. In vel dui laoreet, commodo augue id, pulvinar lacus.</div>
+              </div>
+            </a>
+          </li> -->
+          
+        </ul>
+      </div>
+
+
+        </div>
+      </div>
+    </div>
+
+
+
+
+
+<!--    
+<p><a class="button button-fill sheet-open" href="#" data-sheet=".my-sheet">Open Sheet</a></p> -->
+
+
+<div class="popup popup-about" style="">
+    <div class="block">
+      <p style="float: left;"></p>
+      <p style="float: right;"><a class="link popup-close" href="#">Cerrar</a></p>
+      
+      <div class="">
+
+         <div class="block block-strong row" id="marcadores">
+       
+      </div>
+
+      <a class="button fill-form-from-data" id="actualizarmarcador" onclick="ActualizarMarcador()" style="background: #15496e;color: #fefefe;">ACTUALIZAR MARCADOR</a>
+        
+      </div>
+    </div>
+  </div>
+
+  <div id="tiebreak"></div>
+
+<!--  <div class="sheet-modal my-sheet">
+    <div class="toolbar">
+      <div class="toolbar-inner">
+        <div class="left"></div>
+        <div class="right"><a class="link sheet-close" href="#">Cerrar</a></div>
+      </div>
+    </div>
+    <div class="sheet-modal-inner">
+      <div class="block">
+
+         <div class="block block-strong row">
+        <div class="col">
+          <label for="">EQUIPO 1</label>
+         <input type="number" placeholder="0"  id="marcador1" style="font-size: 40px;width: 50%;">
+
+         </div>
+        <div class="col">
+                    <label for="">EQUIPO 2</label>
+
+                   <input type="number" placeholder="0" id="marcador2"  style="font-size: 40px;width: 50%;">
+
+
+          </div>
+      </div>
+
+      <a class="button fill-form-from-data" id="actualizarmarcador" onclick="ActualizarMarcador()" style="background: #15496e;color: #fefefe;">ACTUALIZAR MARCADOR</a>
+        
+      </div>
+    </div>
+  </div> -->
+
+
+  <br>
+
+
+
+</div>
+</div>
+
+<style>
+  .demo-swiper .swiper-slide {
+    font-size: 25px;
+    font-weight: 300;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #fff;
+    color: #000;
+  }
+
+  .demo-swiper .swiper-slide {
+    box-sizing: border-box;
+    border: 1px solid #ddd;
+    background: #fff;
+  }
+
+  .demo-swiper {
+    margin: 0px 0 35px;
+    font-size: 18px;
+    height: 120px;
+  }
+
+  .demo-swiper.demo-swiper-auto .swiper-slide {
+    width: 85%;
+  }
+
+  .demo-swiper.demo-swiper-auto .swiper-slide:nth-child(2n) {
+    width: 70%;
+  }
+
+  .demo-swiper.demo-swiper-auto .swiper-slide:nth-child(3n) {
+    width: 30%;
+  }
+</style>

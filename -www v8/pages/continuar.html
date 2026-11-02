@@ -1,0 +1,164 @@
+<div class="page" data-name="continuar">
+    <div class="navbar colornavbar" >
+        <div class="navbar-inner">
+            <div class="left">
+                <a href="#" style="color: #fefefe!important"  class="link icon-only panel-open" data-panel="left">
+                    <i class="icon f7-icons ios-only">menu</i>
+                    <i class="icon material-icons md-only">menu</i>
+                </a>
+            </div>
+            <div class="title sliding">
+            </div>
+
+            <div class="right" >
+            <!--    <a  style="color: #fefefe!important" class="link" href="/carrito/" >
+                <i class="icon f7-icons ios-only">arrow_left</i>
+                <i class="icon material-icons md-only">arrow_left</i>
+                <span class="if-not-md"></span>
+
+            </a> -->
+
+        </div>
+
+    </div>
+</div>
+<div class="page-content">
+
+     <div class="divisiones4" ><span style="margin-top: .5em;margin-left: .5em;">Opciones de entrega</span></div>
+
+      <div class="block m-0">
+         
+         <div class="list media-list sortable" id="" style="">           
+
+                <ul id="lista-opcionesentrega">
+                    
+                </ul>
+
+
+            </div>
+     
+    </div>
+
+
+
+     <div id="habilitarfechaentrega" style="display: none;">
+     <div class="divisiones5" ><span style="margin-top: .5em;margin-left: .5em;">Fecha de entrega</span></div>
+    <div class="block m-0">
+         
+        <div class="list no-hairlines-md">
+        <ul>
+          <li>
+            <div class="item-content item-input">
+              <div class="item-inner">
+                <div class="item-input-wrap">
+                  <input type="datetime-local" placeholder="Select date and time" style="max-width: 100vw;font-size: 14px;
+    color: #757575;
+    line-height: 20px;" id="inputfecha" onchange="Validarfecha()" />
+                </div>
+              </div>
+            </div>
+          </li>
+        </ul>
+      </div>
+     
+     
+    </div>
+  </div>
+
+
+
+
+    <div id="habilitardireccionentrega" style="display: none;">
+     <div class="divisiones4" ><span style="margin-top: .5em;margin-left: .5em;">Dirección de entrega</span></div>
+    <div class="block m-0">
+         
+         <div class="list media-list sortable" id="" style="">           
+
+                <ul id="lista-direcciones">
+                    
+                </ul>
+
+
+            </div>
+     
+    </div>
+  </div>
+
+
+
+   <div class="divisiones6" style="margin-top: 1.5em" ><span style="margin-top: .5em;margin-left: .5em;">Tipo de pago</span></div>
+
+      <div class="block m-0">
+         
+         <div class="list media-list sortable" id="" style="">           
+
+                <ul id="lista-tipodepagos">
+                    
+                </ul>
+            </div>
+     
+    </div>
+
+
+         <div class="list" id="habilitarfoto" style="display: none;">
+                <ul>
+                    <button  onclick="AbrirModalFotoComprobante()" class="button button-fill botonesaccion botonesredondeado estiloboton" style="margin-top: 1em;"> Sube tu comprobante</button>
+                           <div class="check-list" style="    display: none;
+                                        margin-right: 10em;
+                                         top: -.2em;
+                                        position: absolute;
+                                           right: -6em;"><span></span></div>
+                </ul>
+
+
+                        
+                
+              </div>
+    <div class="block row">
+              <div style="background-color:#dfdfdf;border-radius:10px;padding-top: .5px;padding-bottom: .5px;display: none;" id="aparecerimagen">
+              <div class="block">
+                  <div class="row no-gap" style="text-align: center;"> 
+                   <img src="" id="imagencomprobante" width="60">
+                  </div>
+                </div>
+
+
+        </div>
+
+      </div>
+
+          
+   
+
+
+
+                         <div class="block block-strong row">
+                            <div class="col"></div>
+                        </div>
+
+</div>
+
+
+<!--  <div class="fab fab-extended fab-center-bottom color-red">
+     <button type="button" class="button fill-form-from-data botones botonesredondeado " onclick="ContinuarDetalle()" style="width: 14em;margin-left: auto;margin-right: auto;margin-top: 1em;font-weight:bold;" id="btnregistro" >Confirmar orden</button>
+
+  </div> -->
+
+
+   <div class="fab fab-right-bottom">
+     <a  onclick="ContinuarDetalle()" class="guardarboton">
+     <span class="material-icons">
+      done_all
+      </span>
+    </a>
+    </div>
+ 
+     <div class="fab fab-right-top ">
+        <a class="regresar link back">
+          <i class="icon f7-icons if-not-md">arrow_left</i>
+          <i class="icon material-icons md-only">arrow_left</i>
+        </a>
+       
+      </div>
+
+</div>

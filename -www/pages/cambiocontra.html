@@ -1,0 +1,134 @@
+<div class="page" data-name="cambiocontra">
+	<div class="navbar colornavbar" style="">
+		<div class="navbar-inner">
+
+			<div class="title sliding  w-100">
+				<h1 class="block-title">Reestablecer contraseña</h1>
+
+
+			</div>
+
+			<div class="right" >
+
+				<!-- <a  style="color: #fefefe!important" class="link back" >
+					<i class="icon f7-icons ios-only">arrow_left</i>
+					<i class="icon material-icons md-only">arrow_left</i>
+					<span class="if-not-md"></span>
+
+				</a> -->
+
+			</div>
+
+
+
+
+			<div class="title sliding">
+				<figure class="logo-title"></figure></div>
+
+				<form data-search-container=".components-list" data-search-in="a" class="searchbar searchbar-expandable searchbar-components searchbar-init">
+					<div class="searchbar-inner">
+						<div class="searchbar-input-wrap">
+							<input type="search" placeholder="Search components" />
+							<i class="searchbar-icon"></i>
+							<span class="input-clear-button"></span>
+						</div>
+						<span class="searchbar-disable-button">Cancel</span>
+					</div>
+				</form>
+			</div>
+		</div>
+		<div class="page-content ptr-content ptr-content-totales">
+			<div class="ptr-preloader">
+				<div class="preloader"></div>
+				<div class="ptr-arrow"></div>
+			</div> 
+			<div class="row">
+				<div class="col">
+					<div class="block">
+						<form class="list" id="my-form">
+
+							<ul>
+								
+								
+
+								<li>
+									<div class="item-content item-input">
+										<div class="item-inner">
+											<div class="item-title item-label">Contraseña</div>
+											<div class="item-input-wrap">
+												<input type="password" name="v_contra1"  placeholder="Contraseña" id="v_contra1">
+											</div>
+											<label class="lbl" style="color:red;" for="" id="lblcontra1"></label>
+										</div>
+									</div>
+								</li>
+								<li>
+									<div class="item-content item-input">
+										<div class="item-inner">
+											<div class="item-title item-label">Confirmar contraseña</div>
+											<div class="item-input-wrap">
+												<input type="password" name="v_contra2" placeholder="Confirmar contraseña" id="v_contra2" onkeyup ="CoincidirContra('v_contra1','v_contra2')">
+											</div>
+											<label class="lbl"  for="" id="lblcontra2"></label>
+										</div>
+									</div>
+								</li>
+								<div id="respuesta" style="margin-left: 1em;"></div>
+
+								<li>
+									<div class="item-content item-input">
+
+									</div>
+								</li>
+
+								
+							</ul>
+						</form>
+						<div class="block block-strong row">
+							<div class="col"><a class="button convert-form-to-data botones botonesredondeado" href="/" >Cancelar</a></div>
+							<div class="col"><a class="button fill-form-from-data botones botonesredondeado" onclick="Reestablecercontra()" style="">Reestablecer</a></div>
+						</div>
+
+					</div>
+				</div>
+			</div>
+
+
+
+
+
+
+		</div>
+
+		 <div class="fab fab-right-bottom color-orange">
+        <a href="/verificacion/">
+          <i class="icon f7-icons if-not-md">arrow_left</i>
+          <i class="icon material-icons md-only">arrow_left</i>
+        </a>
+	</div>
+
+	<style>
+		
+		
+
+		.enviar{background:#d25959;box-shadow:none;color:white;margin-bottom:0;width:100px}
+		.enviar:hover{text-decoration:underline}
+		.confirmacion{font-size: 1.4rem;
+			line-height: 1.42857;
+			font-weight: 600;
+			color: rgba(0,0,0,0.9);
+			margin: 4px 0 12px 0;
+			text-align: left;
+			color: green;}
+			.negacion{font-size: 16px;
+				line-height: 1.42857;
+				color: rgba(0,0,0,0.9);
+				margin: 4px 0 12px 0;
+				text-align: left;
+				color: #d11124;}
+
+				.lbl{
+					color: red!important;
+				}
+			</style>
+
