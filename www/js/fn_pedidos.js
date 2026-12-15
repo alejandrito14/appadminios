@@ -336,7 +336,7 @@ function FiltrarpedidosAdmin(estatus,dia1){
 		//CambiarTabs(estatus,dia);
 		var idsucursales=localStorage.getItem('idsucursales');
 		var datos="idsucursales="+idsucursales+"&estatus="+estatus+"&dia="+dia1+"&codigoserv="+codigoserv;
-		var pagina = "ObtenerTodosPedidosadmin4.php";
+		var pagina = "ObtenerTodosPedidosadmin5.php";
 
 		$.ajax({
 		type: 'POST',
@@ -365,7 +365,7 @@ function FiltrarpedidosAdmin2(estatus,dia1){
 
 		var idsucursales=localStorage.getItem('idsucursales');
 		var datos="idsucursales="+idsucursales+"&estatus="+estatus+"&dia="+dia1+"&codigoserv="+codigoserv;
-		var pagina = "ObtenerTodosPedidosadmin4.php";
+		var pagina = "ObtenerTodosPedidosadmin5.php";
 
 		$.ajax({
 		type: 'POST',

@@ -45,7 +45,6 @@ function ObtenerrutaReporte() {
 		dataType: 'json',
 		data:datos,
 		url: urlphp2+pagina,
-		async:false,
 		success: function(datos){
 				
 			var carpeta=datos.respuesta.carpeta;
@@ -77,7 +76,6 @@ function ObtenerConfiVersion() {
 		dataType: 'json',
 		data:datos,
 		url: urlphp2+pagina,
-		async:false,
 		success: function(datos){
 
 		

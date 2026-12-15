@@ -6,7 +6,7 @@ function ObtenerCantidadNuevasAdmin() {
 
 		var datos="iduseradmin="+id_useradmin+"&codigoserv="+codigoserv;
 		var pagina = "ObtenerNuevasNotificacionesAdmin.php";
-
+		if(id_useradmin!=null){
 		$.ajax({
 		type: 'POST',
 		dataType: 'json',
@@ -34,6 +34,8 @@ function ObtenerCantidadNuevasAdmin() {
 		}
 
 	});
+
+	}
 	
 }
 

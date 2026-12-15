@@ -158,12 +158,19 @@ function validar_login()
 	var data = "usuario="+usuario+"&contrasena="+password+"&codservicio="+codigoser+"&tokenfirebase="+tokenfirebase+"&sistema="+sistema+"&uuid="+uuid;
 
 	if (usuario!='' && password!='') {
+		if (!urlphp2) {
+			onDeviceReady().done(validar_login).fail(function() {
+				alerta('No se pudo conectar con el servidor. Intenta nuevamente.', '');
+			});
+			return;
+		}
 		$.ajax({
 			type: 'POST',
 			dataType: 'json',
 			url: urlphp2+pagina,
 			data: data,
-		
+			crossDomain: true,
+			cache: false,
 			success: function(datos){
 
 				var resultado=datos.respuesta;
@@ -257,8 +264,12 @@ function salir_app()
 			localStorage.removeItem("iddireccion");
 			localStorage.removeItem('pregunta');
 			app.router.navigate("/");
-
-			
+             clearInterval(intervalo5);
+             clearInterval(intervalo4);
+				 clearInterval(intervalo);
+				 clearInterval(intervalo2);
+				 clearInterval(intervalo6);
+				
 		},error: function(XMLHttpRequest, textStatus, errorThrown){ 
 			var error;
 			if (XMLHttpRequest.status === 404) error = "Pagina no existe "+pagina+" "+XMLHttpRequest.status;// display some page not found error 

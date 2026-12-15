@@ -57,7 +57,10 @@ if (self !== top) {
  var urlphpapp;
  var logowhapsap;
  var codigoserv;
-var uid="";
+ var servidor;
+ var rutaserver;
+ var configuracionServidorPendiente = null;
+ var inicioSucursalesPendiente = false;
 $(document).ready(function() {
 
 	
@@ -68,13 +71,8 @@ $(document).ready(function() {
         window.isphone = true;
     }
 
-    if( window.isphone ) {
-		// 
-        document.addEventListener("deviceready", onDeviceReady, false);
-    } else {
+    onDeviceReady();
 
-        onDeviceReady();
-    }
 
 
 
@@ -95,13 +93,16 @@ $(document).ready(function() {
         var intervalo5=0;
         var intervalo6=0;
         var produccion = 1;
-        var version='1.1.30';
+        var version='1.1.31';
 
-      
+       
 
 
 function onDeviceReady() {
-	
+ if (urlphp2) return $.Deferred().resolve().promise();
+ if (configuracionServidorPendiente) return configuracionServidorPendiente.promise();
+ var configuracion = $.Deferred();
+ configuracionServidorPendiente = configuracion;
 
  if (produccion == 0) {
       codigoservicio='00';
@@ -117,33 +118,40 @@ function onDeviceReady() {
     url: 'https://iss2.mx/is-admin/Obtenerdatosservidor.php',
     crossDomain: true,
     cache: false,
+    timeout: 15000,
     data:datos,
   
     success: function(resp){
+    if (resp.vigente != 1 || (produccion != 0 &&
+        (!resp.datosservidor || !resp.datosservidor.urlapp || !resp.datosservidor.carpetaapp))) {
+        configuracionServidorPendiente = null;
+        configuracion.reject();
+        return;
+    }
+		
+    var puertosockect="";
+    var carpetaapp="";
+    codigoserv=codigoservicio;
+	var servidor="";
+	var puertosocket="";
+    if (resp.datosservidor!=null) {
+    	  servidor=resp.datosservidor.urlapp;
+         puertosocket=resp.datosservidor.puertosocket;
+         rutaserver=resp.datosservidor.urlapp;
+         puertosockect=resp.datosservidor.puertosocket;
+         carpetaapp=resp.datosservidor.carpetaapp;
+	
+    }else{
 
-    	var puertosockect="";
-    	var carpetaapp="";
-    	codigoserv=codigoservicio;
-		var servidor="";
-		var puertosocket="";
-		if (resp.datosservidor!=null) {
-			servidor=resp.datosservidor.urlapp;
-			puertosocket=resp.datosservidor.puertosocket;
-			rutaserver=resp.datosservidor.urlapp;
-			puertosockect=resp.datosservidor.puertosocket;
-			carpetaapp=resp.datosservidor.carpetaapp;
+    	 server="http://localhost:8888/is-market/";
+        	//var urlphp = "http://localhost:8888/is-market/app/php/"; 
+            urlimagenes = "http://localhost:8888/is-market/www/catalogos/"; 
+        	urlphp2 = "http://localhost:8888/is-market/app/php/administrador/"; 
+        	imagenlogin = "http://localhost:8888/is-market/www/images/loginapp.png"; 
+        	urlphpapp = "http://localhost:8888/is-market/";
+        	logowhapsap="http://localhost:8888/is-market/www/images/whatsapp.png";
 
-		}else{
-
-			servidor="http://localhost:8888/is-market/";
-				//var urlphp = "http://localhost:8888/is-market/app/php/"; 
-				urlimagenes = "http://localhost:8888/is-market/www/catalogos/"; 
-				urlphp2 = "http://localhost:8888/is-market/app/php/administrador/"; 
-				imagenlogin = "http://localhost:8888/is-market/www/images/loginapp.png"; 
-				urlphpapp = "http://localhost:8888/is-market/";
-				logowhapsap="http://localhost:8888/is-market/www/images/whatsapp.png";
-
-		}
+    }
    
 
         localStorage.setItem('servidor',servidor);
@@ -153,17 +161,9 @@ function onDeviceReady() {
       if (resp.vigente==1) {
 
 
-
-
-
-
-
-
-
-
 	  if (produccion == 0)
         {
-        	
+        	  
 		var valorcod=localStorage.getItem("codigoserv");
 				    codigoserv=valorcod+'/';
 
@@ -183,7 +183,7 @@ function onDeviceReady() {
         }else
         {
 
-  
+
 			if (localStorage.getItem("codigoserv")!=undefined && localStorage.getItem("codigoserv")) {
 
 				valorcod=localStorage.getItem("codigoserv");
@@ -206,65 +206,60 @@ function onDeviceReady() {
         	urlphpapp = rutaserver+"/IS-U-ORDER/app/";
 			logowhapsap=rutaserver+"/IS-U-ORDER/images/whatsapp.png";
 
-
-		}
+        }
 
         
-		
-				ObtenerConfiEmpresa();
-				getToken();
+ 		ObtenerConfiEmpresa();
+		if (window.FirebasePlugin) {
+			try { getToken(); } catch (error) { console.error('Error al obtener el token:', error); }
+		}
 
-				var tokenfirebase=localStorage.getItem('tokenfirebase');
-
-		
-			localStorage.setItem('idsucursales',0);
-			localStorage.setItem('rutaine',0);
-			window.open = cordova.InAppBrowser.open;
-
-			localStorage.setItem('confecha',0);
-			localStorage.setItem('condirecionentrega',0);
-			localStorage.setItem('idtipodepago',0);
-			localStorage.setItem('llevafoto',0);
-			localStorage.setItem('rutacomprobante','');
-			localStorage.setItem('idopcionespedido',0);
-			localStorage.setItem('iddireccion',0);
-			pictureSource=navigator.camera.PictureSourceType;
-			destinationType=navigator.camera.DestinationType;
+ 		  var tokenfirebase=localStorage.getItem('tokenfirebase');
 
 
-			if (Framework7.device.ios) {
-				localStorage.setItem("SO", "ios");
-			}
+	localStorage.setItem('idsucursales',0);
+	localStorage.setItem('rutaine',0);
 
-			if (Framework7.device.android) {
-				localStorage.setItem("SO", "android");
-			}
+	localStorage.setItem('confecha',0);
+  	localStorage.setItem('condirecionentrega',0);
+  	localStorage.setItem('idtipodepago',0);
+    localStorage.setItem('llevafoto',0);
+    localStorage.setItem('rutacomprobante','');
+    localStorage.setItem('idopcionespedido',0);
+	localStorage.setItem('iddireccion',0);
+   // pictureSource=navigator.camera.PictureSourceType;
+   // destinationType=navigator.camera.DestinationType;
 
-			if (Framework7.device.desktop) {
-				localStorage.setItem("SO", "desktop");
-			}
+
+    if (Framework7.device.ios) {
+    	localStorage.setItem("SO", "ios");
+    }
+
+    if (Framework7.device.android) {
+    	localStorage.setItem("SO", "android");
+    }
+
+    if (Framework7.device.desktop) {
+    	localStorage.setItem("SO", "desktop");
+    }
+
+   // ObtenerConfiEmpresa();
+        if (window.device && window.device.uuid) {
+            localStorage.setItem("UUID", window.device.uuid);
+        }
+        configuracionServidorPendiente = null;
+        configuracion.resolve();
+
+  }
 
 
-		
-	}
-
-		// ObtenerConfiEmpresa();
-			uid=device.uuid;
-			localStorage.setItem("UUID",uid);
-
-	  },error: function(XMLHttpRequest, textStatus, errorThrown){ 
-        var error;
-            if (XMLHttpRequest.status === 404) error = "Pagina no existe "+pagina+" "+XMLHttpRequest.status;// display some page not found error 
-            if (XMLHttpRequest.status === 500) error = "Error del Servidor"+XMLHttpRequest.status; // display some server error 
-                //alerta("Error leyendo fichero jsonP "+d_json+pagina+" "+ error,"ERROR"); 
-          console.log("Error leyendo fichero jsonP "+d_json+pagina+" "+ error,"ERROR");
-		  alert('error al conectar iss2.mx');
+   },error: function(XMLHttpRequest, textStatus, errorThrown){
+        configuracionServidorPendiente = null;
+        console.error('Error al obtener la configuración del servidor:', textStatus, errorThrown);
+        configuracion.reject();
       }
-
     });
-
-
-
+    return configuracion.promise();
 
 
 
@@ -274,11 +269,32 @@ function onDeviceReady() {
 
 
 
+function actualizarSucursalesAlReanudar() {
+    if (localStorage.getItem('id_useradmin') && $('.page-current[data-name="inicio"]').length) {
+        if (urlphp2) {
+            ObtenerSucursales();
+        } else {
+            iniciarPantallaSucursales();
+        }
+    }
+}
+
+document.addEventListener('deviceready', function() {
+    if (navigator.camera) {
+        pictureSource = navigator.camera.PictureSourceType;
+        destinationType = navigator.camera.DestinationType;
+    }
+    if (window.device && window.device.uuid) {
+        localStorage.setItem('UUID', window.device.uuid);
+    }
+    document.addEventListener('resume', actualizarSucursalesAlReanudar, false);
+}, false);
+window.addEventListener('online', actualizarSucursalesAlReanudar, false);
+
 $$(document).on('page:init','.page[data-name="index"]',function(e)
 {
 
-
- 		ObtenerConfiEmpresa();
+		onDeviceReady().done(ObtenerConfiEmpresa);
  		//ObtenerrutaReporte();
 
  	var session=localStorage.getItem('session');
@@ -312,12 +328,16 @@ $$(document).on('page:init','.page[data-name="aviso"]',function(e)
 
 
 
-$$(document).on('page:init','.page[data-name="inicio"]',function(e)
-{
+function iniciarPantallaSucursales() {
+    if (inicioSucursalesPendiente) return;
+    inicioSucursalesPendiente = true;
+    onDeviceReady().done(function() {
+    inicioSucursalesPendiente = false;
 	myStopFunction(intervalo);
 	myStopFunction(intervalo6);
 	localStorage.setItem('buscador',0);
 	
+	ObtenerSucursales();
 	ObtenerConfiVersion();
 	ObtenerrutaReporte();
 	$('.badge6').css('aadisplay','none');
@@ -354,7 +374,6 @@ $$(document).on('page:init','.page[data-name="inicio"]',function(e)
 			}
 
 			
- 		ObtenerSucursales();
  		//ObtenerTodospedidosAdmin();
 
  		var nombre=localStorage.getItem('nombre');
@@ -365,9 +384,16 @@ $$(document).on('page:init','.page[data-name="inicio"]',function(e)
  			$("#nombreusuario").css('width','20em');
  		}
 
- 			intervalo4=setInterval("ObtenerSucursales()",4000);
+ 			myStopFunction(intervalo4);
+			intervalo4=setInterval("ObtenerSucursales()",4000);
+    }).fail(function() {
+        inicioSucursalesPendiente = false;
+        console.error("No se pudo cargar la configuración del servidor.");
+    });
+}
 
-
+$$(document).on('page:init','.page[data-name="inicio"]',function(e) {
+    iniciarPantallaSucursales();
 });
 
 

@@ -1,4 +1,9 @@
+var consultaSucursalesEnCurso = false;
+
 function ObtenerSucursales() {
+
+	if (!urlphp2 || consultaSucursalesEnCurso) return;
+	consultaSucursalesEnCurso = true;
 
 	var pagina = "ObtenerListadoSucursalesAdmin.php";
 
@@ -12,8 +17,8 @@ function ObtenerSucursales() {
 
 		type: 'POST',
 		dataType: 'json',
+		timeout: 15000,
 		url: urlphp2+pagina,
-		async:false,
 		data:datos,
 		success: function(datos){
 				
@@ -27,13 +32,10 @@ function ObtenerSucursales() {
 			PintarSucursales(sucursales,imagen);
 			
 
-		},error: function(XMLHttpRequest, textStatus, errorThrown){ 
-			var error;
-				if (XMLHttpRequest.status === 404) error = "Pagina no existe "+pagina+" "+XMLHttpRequest.status;// display some page not found error 
-				if (XMLHttpRequest.status === 500) error = "Error del Servidor"+XMLHttpRequest.status; // display some server error 
-								//alerta("Error leyendo fichero jsonP "+d_json+pagina+" "+ error,"ERROR"); 
-								console.log("Error leyendo fichero jsonP "+d_json+pagina+" "+ error,"ERROR");
-					}
+		},error: function(XMLHttpRequest, textStatus, errorThrown){
+			console.error('Error al obtener sucursales:', textStatus, errorThrown);
+		},
+		complete: function() { consultaSucursalesEnCurso = false; }
 		});
 
 	}
